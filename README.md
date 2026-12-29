@@ -125,13 +125,6 @@ QuizN2/
 └── package.json
 ```
 
-## 🔭 Próximos passos
-
-- [ ] Editar e excluir temas e perguntas
-- [ ] Remover a aba de exemplo *Explore* e ocultar a aba *game*
-- [ ] Guardar o histórico de pontuações
-- [ ] Adicionar capturas de tela a este README
-
 ## 🌎 English
 
 <details>
